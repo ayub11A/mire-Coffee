@@ -1,0 +1,643 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Mire Coffee</title>
+  <link rel="stylesheet" href="index.css">
+  <!-- Font Awesome 6 CDN -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css" integrity="sha512-2SwdPD6INVrV/lHTZbO2nodKhrnDdJK9/kg2XD1r9uGqPo1cUbujc+IYdlYdEErWNu69gVcYgdxlmVmzTWnetw==" crossorigin="anonymous" referrerpolicy="no-referrer" />
+  <script src="https://www.paypal.com/sdk/js?client-id=YOUR_CLIENT_ID"></script>
+</head>
+<body>
+
+  <!-- ===== HEADER ===== -->
+  <header class="header">
+    
+    <a href="#" class="logo">
+      <img src="mire.jpg" alt="Mire Coffee Logo">
+      <h1>mire-coffe</h1>
+    </a>
+    
+
+    <nav class="nav-bar">
+      <a href="#home">Home</a>
+      <a href="#about">About</a>
+      <a href="#menu">Menu</a>
+      <a href="#products">Product</a>
+      <a href="#review">Review</a>
+      <a href="#contact">Contact</a>
+      <a href="#Blog">Blog</a>
+    </nav>
+
+    <div class="icons">
+      <div class="fas fa-search" id="search-btn"></div>
+      <div class="fas fa-shopping-cart" id="shopping-btn"></div>
+      <div class="fas fa-bars" id="menu-btn"></div>
+      <!-- <div class="fas fa-moon" id="moon-btn"></div> -->
+    </div>
+
+    <!-- Search form -->
+    <div class="search-form">
+      <input type="search" id="search-box" placeholder="search here...">
+      <label for="search-box" class="fas fa-search"></label>
+    </div>
+  </header>
+
+  <!-- ===== CART ITEMS ===== -->
+  <div class="cart-items-container">
+    <div class="cart-item">
+      <span class="fas fa-times"></span>
+      <img src="cart-item1-removebg-preview.png" alt="">
+
+      <div class="content">
+        <h1>Cart-1</h1>
+        <div class="price">$2</div>
+      </div>
+    </div>
+
+    <div class="cart-item">
+      <span class="fas fa-times"></span>
+      <img src="cart-item2-removebg-preview.png" alt="Black Coffee">
+      <div class="content">
+        <h1>Cart-2</h1>
+        <div class="price">$2</div>
+      </div>
+    </div>
+
+    <div class="cart-item">
+      <span class="fas fa-times"></span>
+      <img src="cart-item3.jpg" alt="Green Coffee">
+      <div class="content">
+        <h1>Cart-3</h1>
+        <div class="price">$2</div>
+      </div>
+    </div>
+    <a href="#" class="btn">check out now</a>
+  </div>
+      <!-- ----Home-section starts---- -->
+            <section class="Home" id="home">
+              <div class="content">
+                <h1><span>fresh  </span> coffe <span>  in the  </span> morning</h1>
+                <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. <br> Voluptates hic provident quidem magnam dolorem architecto <br> tempora enim. Repellendus beatae animi a velit quos libero <br>obcaecati? Ducimus quo molestiae officiis soluta!</p>
+                <a href="#menu" class="btn">get yours now</a>
+              </div>
+              
+            </section>
+      <!-- ----Home-section ends---- -->
+
+     
+     
+      <!-- ---About-section stars ----->
+    
+    <section class="About" id="about">
+       <h1 class="Heading"><span>About</span>Us</h1>
+       <div class="raw">
+        <div class="imges">
+          <img src="about-page-cover.jpg" alt="">
+        
+        </div>
+        <div class="content">
+         <h1> what makes <span>our coffe</span> more special <span>?</span></h1>
+         <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. <br> Distinctio sequi sint soluta, perferendis modi, <br> nulla similique officiis sunt minima neque pariatur <br>doloremque natus recusandae animi nesciunt, <br>magnam eligendi eveniet cumque.</p>
+        <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. <br> Quaerat, fugit voluptas maxime laudantium eos commodi quam <br>inventore alias aspernatur doloribus ab natus, consequatur qui illum <br> velit consectetur dignissimos. Error, nobis!</p>
+           <a href="#menu" class="btn">learn-more</a>
+      </div>
+       </div>
+    </section>
+    
+      <!-- ---About-section ends ----->
+       <!-- --------menu-starts------ -->
+             <section class="menu" id="menu">
+  <h1 class="heading">our <span>menu</span></h1>
+
+  <div class="box-container">
+    <div class="box">
+      <img src="menu11.png" alt="">
+      <h1>Cappuccino</h1>
+      <div class="price">
+        <h2>$2.8 <br> <span>$3.99</span></h2>
+        <a href="#" class="btn">order now</a>
+        
+        <a href="#" class="add" data-name="Cappucchino" data-price="2.8">+</a>
+      </div>
+    </div>
+
+    <div class="box">
+      <img src="menu-3-removebg-preview (1).png" alt="">
+      <h1>black coffee</h1>
+      <div class="price">
+        <h2>$2.8 <br> <span>$3.99</span></h2>
+        <a href="#" class="btn">order now</a>
+         <a href="#" class="add" data-name="black coffee" data-price="2.8">+</a>
+      </div>
+    </div>
+
+    <div class="box">
+      <img src="menu-5-removebg-preview.png" alt="">
+      <h1>Esparesso</h1>
+      <div class="price">
+        <h2>$2.8 <br> <span>$3.99</span></h2>
+        <a href="#" class="btn">order now</a>
+         <a href="#" class="add" data-name="Esparesso" data-price="2.8">+</a>
+      </div>
+    </div>
+    
+     <div class="box">
+      <img src="menu-6-removebg-preview.png" alt="">
+      <h1>Iced Latte</h1>
+      <div class="price">
+        <h2>$2.8 <br> <span>$3.99</span></h2>
+        <a href="#" class="btn">order now</a>
+         <a href="#" class="add" data-name="Iced Latte" data-price="2.8">+</a>
+      </div>
+    </div>
+
+    <div class="box">
+      <img src="menu6.png" alt="">
+      <h1>Americano</h1>
+      <div class="price">
+        <h2>$2.8 <br> <span>$3.99</span></h2>
+        <a href="#" class="btn">order now</a>
+         <a href="#" class="add" data-name="Americano" data-price="2.8">+</a>
+      </div>
+    </div>
+
+     <div class="box">
+      <img src="menu5.png" alt="">
+      <h1>flat white</h1>
+      <div class="price">
+        <h2>$2.8 <br> <span>$3.99</span></h2>
+        <a href="#" class="btn">order now</a>
+         <a href="#" class="add" data-name="flat white" data-price="2.8">+</a>
+      </div>
+    </div>
+
+     <div class="box">
+      <img src="menu7.png" alt="">
+      <h1> chocolate milk </h1>
+      <div class="price">
+        <h2>$2.8 <br> <span>$3.99</span></h2>
+        <a href="#" class="btn">order now</a>
+         <a href="#" class="add" data-name="chocolate milk" data-price="2.8">+</a>
+      </div>
+    </div>
+
+     <div class="box">
+      <img src="menu8.png" alt="">
+      <h1>Latte</h1>
+      <div class="price">
+        <h2>$2.8.99 <br> <span>$3.99</span></h2>
+        <a href="#" class="btn">order now</a>
+         <a href="#" class="add" data-name="Latte" data-price="2.8">+</a>
+      </div>
+    </div>
+
+     <div class="box">
+      <img src="menu9.png" alt="">
+      <h1>macchiato</h1>
+      <div class="price">
+        <h2>$2.8 <br> <span>$3.99</span></h2>
+        <a href="#" class="btn">order now</a>
+         <a href="#" class="add" data-name="macchiato" data-price="2.8">+</a>
+      </div>
+    </div>
+
+     <div class="box">
+      <img src="menu10.png" alt="">
+      <h1>green coffe</h1>
+      <div class="price">
+        <h2>$2.8 <br> <span>$3.99</span></h2>
+        <a href="#" class="btn">order now</a>
+         <a href="#" class="add" data-name="green coffee" data-price="2.8">+</a>
+      </div>
+    </div>
+
+     <div class="box">
+      <img src="menu11.png" alt="">
+      <h1>Cappucchino</h1>
+      <div class="price">
+        <h2>$2.8 <br> <span>$3.99</span></h2>
+        <a href="#" class="btn">order now</a>
+         <a href="#" class="add" data-name="Cappucchino" data-price="2.8">+</a>
+      </div>
+    </div>
+
+     <div class="box">
+      <img src="menu12.png" alt="">
+      <h1>Esparesso</h1>
+      <div class="price">
+        <h2>$2.8<br><span>$3.99</span></h2>
+        <a href="#" class="btn">order now</a>
+         <a href="#" class="add" data-name="Esparesso" data-price="2.8">+</a>
+      </div>
+    </div>
+
+     <div class="box">
+      <img src="menu13.png" alt="">
+      <h1>chocolate milk</h1>
+      <div class="price">
+        <h2>$2.8 <br> <span>$3.99</span></h2>
+        <a href="#" class="btn">order now</a>
+         <a href="#" class="add" data-name="chocolatemilk" data-price="2.8">+</a>
+      </div>
+    </div>
+
+     <div class="box">
+      <img src="menu-3-removebg-preview (1).png" alt="">
+      <h1>Brewed Coffee</h1>
+      <div class="price">
+        <h2>$2.8<br><span>$3.99</span></h2>
+        <a href="#" class="btn">order now</a>
+         <a href="#" class="add" data-name="Brewed coffee" data-price="2.8">+</a>
+      </div>
+    </div>
+
+     <div class="box">
+      <img src="menu-3-removebg-preview (1).png" alt="">
+      <h1>Brewed Coffee</h1>
+      <div class="price">
+        <h2>$2.8 <br> <span>$3.99</span></h2>
+        <a href="#" class="btn">order now</a>
+         <a href="#" class="add" data-name="Brewed Coffe" data-price="2.8">+</a>
+      </div>
+    </div>
+        <!-- ---------quraac---- -->
+       <div class="box">
+      <img src="spageti.jpg" alt="">
+      <h1>qado</h1>
+      <div class="price">
+        <h2>$2.8 <br> <span>$3.99</span></h2>
+        <a href="#" class="btn">order now</a>
+         <a href="#" class="add" data-name="qado" data-price="2.8">+</a>
+      </div>
+    </div>
+           <div class="box">
+      <img src="shawarma.jpg" alt="">
+      <h1> casiryo</h1>
+      <div class="price">
+        <h2>$2.8 <br> <span>$3.99</span></h2>
+        <a href="#" class="btn">order now</a>
+         <a href="#" class="add" data-name="casiryo" data-price="2.8">+</a>
+      </div>
+    </div>
+           <div class="box">
+      <img src="sambusiyah.jpg" alt="">
+      <h1> casiryo</h1>
+      <div class="price">
+        <h2>$2.8 <br> <span>$3.99</span></h2>
+        <a href="#" class="btn">order now</a>
+         <a href="#" class="add" data-name="casiryo" data-price="2.8">+</a>
+      </div>
+    </div>
+            <!-- --------casiryo---- -->
+           <div class="box">
+      <img src="bancake.jpg" alt="">
+      <h1> casiryo</h1>
+      <div class="price">
+        <h2>$2.8 <br> <span>$3.99</span></h2>
+        <a href="#" class="btn">order now</a>
+         <a href="#" class="add" data-name="casiryo" data-price="2.8">+</a>
+      </div>
+    </div>
+           <div class="box">
+      <img src="shawarma.jpg" alt="">
+      <h1> casiryo</h1>
+      <div class="price">
+        <h2>$2.8 <br> <span>$3.99</span></h2>
+        <a href="#" class="btn">order now</a>
+         <a href="#" class="add" data-name="casiryo " data-price="2.8">+</a>
+      </div>
+    </div>
+           <div class="box">
+      <img src="casiryo.jpg" alt="">
+      <h1> casiryo</h1>
+      <div class="price">
+        <h2>$2.8 <br> <span>$3.99</span></h2>
+        <a href="#" class="btn">order now</a>
+         <a href="#" class="add" data-name="casiryo" data-price="2.8">+</a>
+      </div>
+    </div>
+            <!-- --------qado---- -->
+          <div class="box">
+      <img src="breakfast1.jpg" alt="">
+      <h1> qado</h1>
+      <div class="price">
+        <h2>$2.8 <br> <span>$3.99</span></h2>
+        <a href="#" class="btn">order now</a>
+         <a href="#" class="add" data-name="qado" data-price="2.8">+</a>
+      </div>
+    </div>
+
+          <div class="box">
+      <img src="breakfast1.jpg" alt="">
+      <h1> qado</h1>
+      <div class="price">
+        <h2>$2.8 <br> <span>$3.99</span></h2>
+        <a href="#" class="btn">order now</a>
+         <a href="#" class="add" data-name="qado" data-price="2.8">+</a>
+      </div>
+    </div>
+         <!-- -------casho------ -->
+          <div class="box">
+      <img src="breakfast1.jpg" alt="">
+      <h1> casho</h1>
+      <div class="price">
+        <h2>$2.8 <br> <span>$3.99</span></h2>
+        <a href="#" class="btn">order now</a>
+         <a href="#" class="add" data-name="casho" data-price="2.8">+</a>
+      </div>
+    </div>
+
+          <div class="box">
+      <img src="breakfast1.jpg" alt="">
+      <h1> casho</h1>
+      <div class="price">
+        <h2>$2.8 <br> <span>$3.99</span></h2>
+        <a href="#" class="btn">order now</a>
+         <a href="#" class="add" data-name="casho" data-price="2.8">+</a>
+      </div>
+    </div>
+
+          <div class="box">
+      <img src="spaghetti.jfif" alt="">
+      <h1> casho</h1>
+      <div class="price">
+        <h2>$2.8 <br> <span>$3.99</span></h2>
+        <a href="#" class="btn">order now</a>
+         <a href="#" class="add" data-name="casho" data-price="2.8">+</a>
+      </div>
+    </div>
+       <!-- -------cabitaan---- -->
+          <div class="box">
+      <img src="e6e3bd8ec20ced2cf3d2c1791e9f7835.jpg" alt="">
+      <h1> ice coffe</h1>
+      <div class="price">
+        <h2>$2.8 <br> <span>$3.99</span></h2>
+        <a href="#" class="btn">order now</a>
+         <a href="#" class="add" data-name="ice coffe" data-price="2.8">+</a>
+      </div>
+    </div>
+
+          <div class="box">
+      <img src="bc366fd2316cc23e3a2649ff71757359.jpg" alt="">
+      <h1> ice coffe</h1>
+      <div class="price">
+        <h2>$2.8 <br> <span>$3.99</span></h2>
+        <a href="#" class="btn">order now</a>
+         <a href="#" class="add" data-name="ice coffe" data-price="2.8">+</a>
+      </div>
+    </div>
+
+          <div class="box">
+      <img src="a6874d44434d6efdcbd756f549cf84d7.jpg" alt="">
+      <h1> ice coffe</h1>
+      <div class="price">
+        <h2>$2.8 <br> <span>$3.99</span></h2>
+        <a href="#" class="btn">order now</a>
+         <a href="#" class="add" data-name="ice coffe" data-price="2.8">+</a>
+      </div>
+    </div>
+    
+
+  
+  </div>
+
+</section>
+
+       <!-- --------menu-ENDS------ -->
+
+       <!-- ----------product stars- -->
+          <section class="products" id="products">
+  <h1 class="heading">our <span>Products</span></h1>
+
+  <div class="box-container">
+
+    <div class="box">
+      <div class="icons">
+        <!-- <a href="#" class="fas fa-shopping-cart"></a>
+        <a href="#" class="fas fa-share"></a>
+        <a href="#" class="fas fa-eye"></a> -->
+      </div>
+
+      <div class="image">
+        <img src="product1.jpg" alt="">
+      </div>
+
+      <div class="content">
+        <h3>Product</h3>
+        <div class="stars">
+          <i class="fas fa-star"></i>
+          <i class="fas fa-star"></i>
+          <i class="fas fa-star"></i>
+          <i class="fas fa-star"></i>
+          <i class="fas fa-star-half-alt"></i>
+        </div>
+        <!-- <div class="price">$2.8 <br><span>$3.99</span></div> -->
+      </div>
+    </div>
+
+    
+    <div class="box">
+      <div class="icons">
+        <!-- <a href="#" class="fas fa-shopping-cart"></a>
+        <a href="#" class="fas fa-share"></a>
+        <a href="#" class="fas fa-eye"></a> -->
+      </div>
+
+      <div class="image">
+        <img src="product2.jpg" alt="">
+      </div>
+
+      <div class="content">
+        <h3>Product</h3>
+        <div class="stars">
+          <i class="fas fa-star"></i>
+          <i class="fas fa-star"></i>
+          <i class="fas fa-star"></i>
+          <i class="fas fa-star"></i>
+          <i class="fas fa-star-half-alt"></i>
+        </div>
+        <!-- <div class="price">$2.8 <br><span>$3.99</span></div> -->
+      </div>
+    </div>
+
+  </div>
+</section>
+
+       <!-- ----------product ends- -->
+        <!-- ------review-section starts---- -->
+         
+<section class="review" id="review">
+  <h3 class="heading">Customers <span>Review</span></h3>
+  
+  <div class="mire-parent">
+    
+    <div class="mire-child">
+      <img src="Screenshot_2025-10-05_153158-removebg-preview.png" alt="" class="quote">
+      <p>Lorem ipsum, dolor sit amet consectetur adipisicing elit. <br> Voluptatibus ad optio necessitatibus a commodi, dignissimos,<br> inventore quis animi rerum eveniet, quod natus minus laborum <br>totam cum! Recusandae in dolor quam!</p>
+      <img src="pic1-removebg-preview.png"  class="user" alt="">
+      <h2>ikhra alpatros</h2>
+      <div class="stars">
+        <i class="fas fa-star"></i>
+        <i class="fas fa-star"></i>
+        <i class="fas fa-star"></i>
+        <i class="fas fa-star"></i>
+        <i class="fas fa-star-half-alt"></i>
+      </div>
+   
+    </div>
+
+    <div class="mire-child">
+      <img src="Screenshot_2025-10-05_153158-removebg-preview.png" alt="quote">
+      <p>Lorem ipsum, dolor sit amet consectetur adipisicing elit. <br> Voluptatibus ad optio necessitatibus a commodi, dignissimos,<br> inventore quis animi rerum eveniet, quod natus minus laborum <br>totam cum! Recusandae in dolor quam!</p>
+      <img src="mire.jpg"  class="user" alt="">
+      <h2>Mire</h2>
+      <div class="stars">
+        <i class="fas fa-star"></i>
+        <i class="fas fa-star"></i>
+        <i class="fas fa-star"></i>
+        <i class="fas fa-star"></i>
+        <i class="fas fa-star-half-alt"></i>
+      </div>
+     
+    </div>
+
+    <div class="mire-child">
+      <img src="Screenshot_2025-10-05_153158-removebg-preview.png" alt="quote">
+      <p>Lorem ipsum, dolor sit amet consectetur adipisicing elit. <br> Voluptatibus ad optio necessitatibus a commodi, dignissimos,<br> inventore quis animi rerum eveniet, quod natus minus laborum <br>totam cum! Recusandae in dolor quam!</p>
+      <img src="pic3-removebg-preview.png"  class="user" alt=  "">
+      <h2>ameet rohe</h2>
+      <div class="stars">
+        <i class="fas fa-star"></i>
+        <i class="fas fa-star"></i>
+        <i class="fas fa-star"></i>
+        <i class="fas fa-star"></i>
+        <i class="fas fa-star-half-alt"></i>
+      </div>
+     
+    </div>
+
+  </div>
+</section>
+<!-- ------review-section ends---- -->
+
+
+<!------------ ----contact-starts----->
+
+            <section class="contact" id="contact">
+                <h1 class="heading"> contact  <span>Us</span></h1>
+                <div class="raw">
+                  <iframe class="map" src="https://www.google.com/maps/embed?pb=!1m16!1m12!1m3!1d15949.24387957097!2d45.252667666702834!3d2.0313807670682267!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!2m1!1ssuuqliif!5e0!3m2!1sen!2sso!4v1759694617966!5m2!1sen!2sso" width="600" height="450" style="border:0;" allowfullscreen="" loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe>
+                  <form action="">
+                    <div class="inputBox">
+                      <span class="fas fa-user"></span>
+                      <input type="text" placeholder="input your name">
+                    </div>
+                      <div class="inputBox">
+                      <span class="fas fa-envelope"></span>
+                      <input type="email" placeholder="input your email">
+                    </div>
+                      <div class="inputBox">
+                      <span class="fas fa-phone"></span>
+                      <input type="number" placeholder="input your number">
+                    </div>
+                    <input type="submit" value="contact-now" class="btn">
+                  </form>
+                </div>
+            </section>
+<!------------ ----contact-ends----->
+ <!-- -----------Blog-starts----- -->
+
+          <section class="Blog" id="Blog">
+            <h1 class="heading"> Our <span>Blogs</span></h1>
+            <div class="box-container">
+              <div class="box">
+                <div class="image">
+                  <img src="menu6.png" alt="">
+                </div>
+                <div class="content">
+                  <a href="#" class="tittle">testy and refreshing coffee</a>
+                  <span>by admin/21st , may 2025</span>
+                  <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. In nihil perferendis sed voluptatibus optio eaque aliquid rerum consequatur quam maxime ipsa, unde velit sunt aliquam! Est corrupti nostrum qui. Aut.</p>
+                  <a href="#" class="btn"> Read-more</a>
+                </div>
+              </div>
+           
+
+               <div class="box">
+                <div class="image">
+                  <img src="menu13.png" alt="">
+                </div>
+                <div class="content">
+                  <a href="#" class="tittle">testy and refreshing coffee</a>
+                  <span>by admin/21st , may 2025</span>
+                  <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. In nihil perferendis sed voluptatibus optio eaque aliquid rerum consequatur quam maxime ipsa, unde velit sunt aliquam! Est corrupti nostrum qui. Aut.</p>
+                  <a href="#" class="btn"> Read-more</a>
+                </div>
+              </div>
+               </div>
+          </section>
+          
+
+
+ <!-- -----------Blog-ends----- -->
+     <!-- -------footer-stars------ -->
+                  <section class="footer">
+                    <div class="shar">
+                      <a href="https://www.facebook.com/qaalidi.haweenka" class="fab fa-facebook" id="fa-facebook" target="_blank"></a>
+                      <a href="#" class="fab fa-twitter" id="twitter"></a>
+                       <a href="https://wa.me/252619355029?text=Salaam!%20waxan%20ubahanahay%20dalab%20casho%20location%20Suqlif%20waye" 
+   class="fab fa-whatsapp" 
+   id="whatsap" 
+   target="_blank">
+</a>
+
+                      <a href="https://www.tiktok.com/@mohamedamiin340" class="fab fa-tiktok" id="tiktok" target="_blank"></a>
+                      <a href="#" class="fab fa-instagram" id="instagram"></a>
+                      <a href="#" class="fab fa-pinterest" id="pinterest"></a>
+                      <div class="links">
+                        <a href="#Home">Home</a>
+                        <a href="#About">About</a>
+                        <a href="#menu">menu</a>
+                        <a href="#Product">Products</a>
+                        <a href="#Review">Review</a>
+                        <a href="#Contact">Contact</a>
+                        <a href="#Blog">Blog</a>
+                      </div>
+                      <div class="credit"> created by mr.<span> Ayub mohamed</span> all rights reserved © 2025</div>
+                    </div>
+                  </section>
+
+              
+     <!-- -------footer-end------- -->
+      <!-- ----------cart item------ -->
+     
+     <div id="cartDisplay" class="cart-items-container">
+  <h3>🛒 Your Cart</h3>
+  <ul id="cartItems"></ul>
+  <p><strong>Total:</strong> $<span id="cartTotal">0.00</span></p>
+</div>
+
+     
+      <!-- ----------cart item--end---- -->
+      
+       
+                    <!-- Toast Notification Container -->
+
+                    <div id="successToast" class="success-toast">
+  <div class="success-icon">✅</div>
+  <h2>Success!</h2>
+  <p>Your order has been added to your cart.</p>
+  <button id="closeToast" class="back-btn">Go back</button>
+</div>
+
+
+
+ 
+
+
+                  <!-- -----notivication alert-end-- -->
+        <script src="javascript.js"></script>
+</body>
+</html>
